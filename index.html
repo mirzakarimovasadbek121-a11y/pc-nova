@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NOVA_PC — Professional Kompyuterlar Internet-Do'koni</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div id="pageLoader" class="page-loader" aria-hidden="true">
+    <div class="loader-spinner"></div>
+    <span>NOVA_PC</span>
+  </div>
+
+  <header class="navbar" id="topNavbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo" data-nav="home">
+        <span class="logo-mark">N</span>
+        <span>NOVA_PC</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active" data-nav="home" data-i18n="nav_home">Bosh sahifa</a>
+        <a href="#catalog" class="nav-link" data-nav="catalog" data-i18n="nav_all">Barcha kompyuterlar</a>
+        <a href="#categories" class="nav-link" data-nav="categories" data-i18n="nav_categories">Kategoriyalar</a>
+        <a href="#discounts" class="nav-link" data-nav="discounts" data-i18n="nav_discounts">Chegirmalar</a>
+        <a href="#about" class="nav-link" data-nav="about" data-i18n="nav_about">Biz haqimizda</a>
+        <a href="#contact" class="nav-link" data-nav="contact" data-i18n="nav_contact">Aloqa</a>
+      </nav>
+
+      <div class="nav-actions">
+        <select id="langSelect" class="select-control" aria-label="Language selector">
+          <option value="uz">🇺🇿 O'zbekcha</option>
+          <option value="en">🇬🇧 English</option>
+          <option value="ru">🇷🇺 Русский</option>
+        </select>
+
+        <button type="button" id="themeToggle" class="icon-btn" title="Dark / Light Mode">
+          <span id="themeIcon">☀️</span>
+        </button>
+
+        <button type="button" id="authNavBtn" class="btn btn-outline btn-sm" data-i18n="nav_auth">
+          Registratsiya / Login
+        </button>
+
+        <button type="button" id="cartNavBtn" class="btn btn-primary btn-sm cart-btn">
+          <span data-i18n="nav_cart">Savatcha</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+
+        <button type="button" id="hamburgerBtn" class="hamburger" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge-pill" data-i18n="hero_pill">168+ ORIGINAL KOMPYUTER MODELLARI</span>
+          <h1 data-i18n="hero_title">Yuqori unumdorlikdagi kompyuterlar va noutbuklar</h1>
+          <p data-i18n="hero_desc">
+            Gaming PC, Workstation, Ultrabook va MacBook modellari rasmiy kafolat bilan. Buyurtmalar real vaqt rejimida Telegram bot orqali qabul qilinadi.
+          </p>
+          <div class="hero-cta">
+            <a href="#catalog" class="btn btn-primary" data-i18n="hero_cta_primary">Katalogni ko'rish</a>
+            <a href="#discounts" class="btn btn-outline" data-i18n="hero_cta_secondary">Chegirmadagi modellar</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-box">
+              <strong id="totalModelsStat">168</strong>
+              <span data-i18n="stat_models">Modellar</span>
+            </div>
+            <div class="stat-box">
+              <strong>12</strong>
+              <span data-i18n="stat_brands">Brendlar</span>
+            </div>
+            <div class="stat-box">
+              <strong>24/7</strong>
+              <span data-i18n="stat_support">Qo'llab-quvvatlash</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22500%22%20viewBox%3D%220%200%20800%20500%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22bg%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23090d16%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%231e1b4b%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22800%22%20height%3D%22500%22%20rx%3D%2224%22%20fill%3D%22url(%23bg)%22%2F%3E%3Crect%20x%3D%22110%22%20y%3D%2265%22%20width%3D%22390%22%20height%3D%22245%22%20rx%3D%2214%22%20fill%3D%22%23111827%22%20stroke%3D%22%2338bdf8%22%20stroke-width%3D%223.5%22%2F%3E%3Cpolygon%20points%3D%22113%2C307%20260%2C155%20380%2C245%20497%2C115%20497%2C307%22%20fill%3D%22%233b82f6%22%20opacity%3D%220.28%22%2F%3E%3Crect%20x%3D%22275%22%20y%3D%22310%22%20width%3D%2260%22%20height%3D%2244%22%20fill%3D%22%23334155%22%2F%3E%3Crect%20x%3D%22225%22%20y%3D%22354%22%20width%3D%22160%22%20height%3D%2212%22%20rx%3D%226%22%20fill%3D%22%23475569%22%2F%3E%3Crect%20x%3D%22535%22%20y%3D%2265%22%20width%3D%22165%22%20height%3D%22300%22%20rx%3D%2216%22%20fill%3D%22%230f172a%22%20stroke%3D%22%2306b6d4%22%20stroke-width%3D%223.5%22%2F%3E%3Ccircle%20cx%3D%22617%22%20cy%3D%22138%22%20r%3D%2232%22%20fill%3D%22none%22%20stroke%3D%22%2322d3ee%22%20stroke-width%3D%224%22%2F%3E%3Ccircle%20cx%3D%22617%22%20cy%3D%22218%22%20r%3D%2232%22%20fill%3D%22none%22%20stroke%3D%22%23818cf8%22%20stroke-width%3D%224%22%2F%3E%3Ccircle%20cx%3D%22617%22%20cy%3D%22298%22%20r%3D%2232%22%20fill%3D%22none%22%20stroke%3D%22%23e879f9%22%20stroke-width%3D%224%22%2F%3E%3Ctext%20x%3D%22305%22%20y%3D%22188%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2232%22%20font-weight%3D%22bold%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3ENOVA_PC%3C%2Ftext%3E%3Ctext%20x%3D%22305%22%20y%3D%22220%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2215%22%20fill%3D%22%2338bdf8%22%20text-anchor%3D%22middle%22%3EGAMING%20%26amp%3B%20WORKSTATION%20STORE%3C%2Ftext%3E%3C%2Fsvg%3E" alt="NOVA_PC Gaming & Workstation" class="hero-img" />
+        </div>
+      </div>
+    </section>
+
+    <section id="categories" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="cat_title">Kategoriyalar</h2>
+          <p data-i18n="cat_subtitle">Kerakli yo'nalishni tanlang va mos kompyuterlarni ko'ring</p>
+        </div>
+        <div class="category-grid" id="categoryChips"></div>
+      </div>
+    </section>
+
+    <section id="catalog" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="catalogHeading" data-i18n="catalog_title">Barcha kompyuterlar</h2>
+          <span class="results-count" id="resultsCount">0</span>
+        </div>
+
+        <div class="toolbar">
+          <div class="search-wrap">
+            <input type="search" id="searchInput" class="input-control" placeholder="Nom yoki brend bo'yicha qidirish..." />
+          </div>
+
+          <select id="brandFilter" class="select-control">
+            <option value="ALL" data-i18n="all_brands">Barcha brendlar</option>
+          </select>
+
+          <select id="categoryFilter" class="select-control">
+            <option value="ALL" data-i18n="all_categories">Barcha kategoriyalar</option>
+          </select>
+
+          <select id="sortSelect" class="select-control">
+            <option value="default" data-i18n="sort_default">Saralash: Standart</option>
+            <option value="price_asc" data-i18n="sort_price_asc">Eng arzon mahsulotlar</option>
+            <option value="price_desc" data-i18n="sort_price_desc">Eng qimmat mahsulotlar</option>
+            <option value="newest" data-i18n="sort_newest">Eng yangi mahsulotlar</option>
+            <option value="discounts" data-i18n="sort_discounts">Chegirmadagi mahsulotlar</option>
+          </select>
+
+          <button type="button" id="resetFiltersBtn" class="btn btn-outline btn-sm" data-i18n="reset_filters">
+            Tozalash
+          </button>
+        </div>
+
+        <div class="products-grid" id="productsGrid"></div>
+
+        <div class="pagination-bar" id="paginationBar"></div>
+      </div>
+    </section>
+
+    <section id="discounts" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="discounts_title">Chegirmadagi kompyuterlar</h2>
+          <button type="button" id="showAllDiscountsBtn" class="btn btn-outline btn-sm" data-i18n="view_all_discounts">
+            Barcha chegirmalarni ko'rish
+          </button>
+        </div>
+        <div class="products-grid" id="discountsGrid"></div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div>
+          <h2 data-i18n="about_title">NOVA_PC haqida</h2>
+          <p data-i18n="about_p1">
+            NOVA_PC — dasturchilar, 3D dizaynerlar, kontent yaratuvchilar, ofislar va geymerlar uchun original kompyuter texnikalarini yetkazib beruvchi zamonaviy do'kon.
+          </p>
+          <p data-i18n="about_p2">
+            Har bir qurilma jo'natishdan oldin to'liq texnik tekshiruvdan o'tkaziladi va rasmiy kafolat bilan taqdim etiladi.
+          </p>
+        </div>
+        <div class="about-cards">
+          <div class="info-card">
+            <h3 data-i18n="about_c1_t">100% Original</h3>
+            <p data-i18n="about_c1_d">Rasmiy brendlar va tekshirilgan butlovchi qismlar.</p>
+          </div>
+          <div class="info-card">
+            <h3 data-i18n="about_c2_t">Tezkor Buyurtma</h3>
+            <p data-i18n="about_c2_d">Buyurtmalar Telegram bot orqali darhol qabul qilinadi.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container contact-box">
+        <div>
+          <h2 data-i18n="contact_title">Biz bilan bog'laning</h2>
+          <p data-i18n="contact_desc">Savollaringiz bormi? Bizga xabar yuboring yoki to'g'ridan-to'g'ri murojaat qiling.</p>
+          <ul class="contact-list">
+            <li>📍 Toshkent sh., Amir Temur shoh ko'chasi, 108</li>
+            <li>📞 +998 90 123 45 67</li>
+            <li>✉️ support@novapc.uz</li>
+          </ul>
+        </div>
+        <form id="contactForm" class="card-form">
+          <div class="form-group">
+            <label data-i18n="form_name">Ism</label>
+            <input type="text" id="contactName" class="input-control" required />
+          </div>
+          <div class="form-group">
+            <label data-i18n="form_email">Email</label>
+            <input type="email" id="contactEmail" class="input-control" required />
+          </div>
+          <div class="form-group">
+            <label data-i18n="form_message">Xabar</label>
+            <textarea id="contactMessage" rows="3" class="input-control" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" data-i18n="send_message">Xabar yuborish</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo">
+          <span class="logo-mark">N</span>
+          <span>NOVA_PC</span>
+        </a>
+        <p class="footer-copy" data-i18n="footer_desc">
+          Zamonaviy kompyuterlar, noutbuklar va ish stansiyalari do'koni.
+        </p>
+      </div>
+      <div>
+        <h4 data-i18n="footer_links">Bo'limlar</h4>
+        <ul class="footer-list">
+          <li><a href="#about" data-i18n="nav_about">Biz haqimizda</a></li>
+          <li><a href="#contact" data-i18n="nav_contact">Aloqa</a></li>
+          <li><a href="#terms" id="openTermsLink" data-i18n="footer_terms">Foydalanish shartlari</a></li>
+          <li><a href="#privacy" id="openPrivacyLink" data-i18n="footer_privacy">Maxfiylik siyosati</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer_social">Ijtimoiy tarmoqlar</h4>
+        <ul class="footer-list">
+          <li><a href="https://t.me" target="_blank" rel="noopener noreferrer">Telegram</a></li>
+          <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="yearNow">2026</span> NOVA_PC. <span data-i18n="footer_rights">Barcha huquqlar himoyalangan.</span></span>
+    </div>
+  </footer>
+
+  <!-- Product Detail Modal -->
+  <div class="modal-backdrop" id="detailModal" aria-hidden="true">
+    <div class="modal modal-lg">
+      <button type="button" class="modal-close" data-close-modal="detailModal">✕</button>
+      <div id="detailModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Cart & Checkout Modal -->
+  <div class="modal-backdrop" id="cartModal" aria-hidden="true">
+    <div class="modal modal-lg">
+      <button type="button" class="modal-close" data-close-modal="cartModal">✕</button>
+      <h3 data-i18n="cart_title">Savatcha va Buyurtma</h3>
+      <div id="cartItemsContainer"></div>
+      <div class="cart-summary-row">
+        <strong data-i18n="cart_total">Umumiy narx:</strong>
+        <strong id="cartTotalAmount">$0</strong>
+      </div>
+      <hr class="divider" />
+      <form id="checkoutForm" class="checkout-form">
+        <h4 data-i18n="checkout_heading">Buyurtmani rasmiylashtirish</h4>
+        <div class="form-row">
+          <div class="form-group">
+            <label data-i18n="form_name">Ism *</label>
+            <input type="text" id="orderName" class="input-control" required />
+          </div>
+          <div class="form-group">
+            <label data-i18n="form_phone">Telefon raqami *</label>
+            <input type="tel" id="orderPhone" class="input-control" placeholder="+998901234567" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label data-i18n="form_address">Yetkazib berish manzili *</label>
+          <input type="text" id="orderAddress" class="input-control" required />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label data-i18n="form_payment">To'lov usuli</label>
+            <select id="orderPayment" class="select-control">
+              <option value="Naqd / Karta">Naqd / Karta</option>
+              <option value="Click / Payme">Click / Payme</option>
+              <option value="Bank o'tkazmasi">Bank o'tkazmasi</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label data-i18n="form_notes">Qo'shimcha izoh</label>
+            <input type="text" id="orderNotes" class="input-control" />
+          </div>
+        </div>
+        <button type="submit" id="submitOrderBtn" class="btn btn-primary btn-block" data-i18n="submit_order">
+          Buyurtma berish (Telegram)
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Auth Modal (Supabase) -->
+  <div class="modal-backdrop" id="authModal" aria-hidden="true">
+    <div class="modal modal-sm">
+      <button type="button" class="modal-close" data-close-modal="authModal">✕</button>
+      <div id="authSessionBox" class="hidden">
+        <h3 data-i18n="auth_profile">Profil</h3>
+        <p id="authUserInfo"></p>
+        <button type="button" id="logoutBtn" class="btn btn-outline btn-block" data-i18n="auth_logout">Logout</button>
+      </div>
+      <div id="authFormsBox">
+        <div class="auth-tabs">
+          <button type="button" id="tabLogin" class="tab-btn active" data-i18n="auth_login">Login</button>
+          <button type="button" id="tabSignup" class="tab-btn" data-i18n="auth_signup">Registratsiya</button>
+        </div>
+
+        <form id="loginForm" class="card-form">
+          <div class="form-group">
+            <label data-i18n="form_email">Email</label>
+            <input type="email" id="loginEmail" class="input-control" required />
+          </div>
+          <div class="form-group">
+            <label data-i18n="form_password">Parol</label>
+            <input type="password" id="loginPassword" class="input-control" minlength="6" required />
+          </div>
+          <div id="loginError" class="form-error"></div>
+          <button type="submit" class="btn btn-primary btn-block" data-i18n="auth_login">Login</button>
+        </form>
+
+        <form id="signupForm" class="card-form hidden">
+          <div class="form-group">
+            <label data-i18n="form_name">Ism</label>
+            <input type="text" id="signupName" class="input-control" minlength="2" required />
+          </div>
+          <div class="form-group">
+            <label data-i18n="form_email">Email</label>
+            <input type="email" id="signupEmail" class="input-control" required />
+          </div>
+          <div class="form-group">
+            <label data-i18n="form_password">Parol</label>
+            <input type="password" id="signupPassword" class="input-control" minlength="6" required />
+          </div>
+          <div class="form-group">
+            <label data-i18n="form_confirm_password">Parolni tasdiqlash</label>
+            <input type="password" id="signupConfirm" class="input-control" minlength="6" required />
+          </div>
+          <div id="signupError" class="form-error"></div>
+          <button type="submit" class="btn btn-primary btn-block" data-i18n="auth_signup">Registratsiya</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Legal Modal -->
+  <div class="modal-backdrop" id="legalModal" aria-hidden="true">
+    <div class="modal modal-md">
+      <button type="button" class="modal-close" data-close-modal="legalModal">✕</button>
+      <h3 id="legalTitle"></h3>
+      <p id="legalBody"></p>
+    </div>
+  </div>
+
+  <div id="toastContainer" class="toast-container"></div>
+
+  <script src="./products.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>

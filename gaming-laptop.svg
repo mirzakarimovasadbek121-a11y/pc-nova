@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="scr1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#e879f9"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="24" fill="url(#bg1)"/>
+  <rect x="170" y="65" width="460" height="275" rx="16" fill="#090d16" stroke="#475569" stroke-width="4"/>
+  <rect x="188" y="83" width="424" height="239" rx="8" fill="url(#scr1)" opacity="0.9"/>
+  <circle cx="400" cy="74" r="4" fill="#64748b"/>
+  <path d="M95 348 L705 348 L745 405 Q750 415 735 415 L65 415 Q50 415 55 405 Z" fill="#334155"/>
+  <rect x="330" y="388" width="140" height="14" rx="4" fill="#1e293b"/>
+  <text x="400" y="210" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#ffffff" text-anchor="middle">NOVA_PC</text>
+  <text x="400" y="248" font-family="Arial, sans-serif" font-size="18" fill="#e2e8f0" text-anchor="middle">PRO GAMING &amp; WORKSTATION</text>
+</svg>

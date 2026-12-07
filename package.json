@@ -1,0 +1,10 @@
+{
+  "name": "nova-pc-store",
+  "version": "1.0.0",
+  "description": "NOVA_PC - Professional kompyuterlar internet-do'koni",
+  "private": true,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {}
+}
